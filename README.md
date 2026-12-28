@@ -1,6 +1,6 @@
 # Hi, I'm Md Hasanujamman Bari
 
-**Retail Network Project Manager · Business Analyst** · Beaumont, Texas
+**Business Analyst . Retail Network Project Manager** · Beaumont, Texas
 
 I've spent 18+ years building and running retail distribution networks in telecom and mobile financial
 services (Grameenphone, Robi Axiata, bKash). Today I use **SQL, Excel and Power BI** to turn network data into
