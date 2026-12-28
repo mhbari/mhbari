@@ -2,9 +2,9 @@
 
 **Business Analyst . Retail Network Project Manager** · Beaumont, Texas
 
-I've spent 18+ years building and running retail distribution networks in telecom and mobile financial
-services (Grameenphone, Robi Axiata, bKash). Today I use **SQL, Excel and Power BI** to turn network data into
-decisions: where to grow, which agents to back, and how to keep stock flowing.
+I've spent 18+ years building and running retail distribution networks and sales teams in telecom, fintech and software (Grameenphone, Robi Axiata, bKash, ADDIE Soft). 
+Today, as a Business Analyst at Price and Co., I use SQL, Excel, Power BI and Tableau to turn data into decisions: 
+where to grow, which agents to back, how to keep stock flowing, and how to make processes faster and cheaper to run.
 
 - 🔭 **Featured project:** [Retail Agent Network Performance & Expansion Analytics](https://github.com/mhbari/retail-network-analytics)
 - 🌐 **Portfolio:** [mhbari.github.io](https://mhbari.github.io)
