@@ -15,7 +15,7 @@ decisions: where to grow, which agents to back, and how to keep stock flowing.
 `SQL` `Excel` `Power BI` `Tableau` `SAS` `SAP` `Salesforce` `AS-400` `Primavera P6` `Jira`
 
 ### Impact highlights
-| | |
+| Area | Result |
 |---|---|
 | Network transaction growth (bKash) | 45.71% → 28.32% → 22.86% → 15.03% year over year |
 | Revenue growth (ADDIE Soft) | +28%, market share +15% |
